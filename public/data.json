@@ -1,0 +1,466 @@
+{
+  "settings": {
+    "shopInfo": {
+      "address": "Via de' Tornabuoni, 1, 50123 Firenze FI, Italy",
+      "phone": "+39 055 123 4567",
+      "email": "consult@jewelco-florence.com",
+      "hours": {
+        "weekdays": "10:00 AM – 7:00 PM",
+        "saturday": "11:00 AM – 6:00 PM",
+        "sunday": "Closed (By Appointment Only)"
+      },
+      "social": {
+        "instagram": "https://instagram.com",
+        "pinterest": "https://pinterest.com",
+        "facebook": "https://facebook.com"
+      }
+    }
+  },
+  "services": [
+    {
+      "id": "S1",
+      "title": "Custom Design",
+      "duration": "Varies",
+      "priceRange": "Starting from $5,000",
+      "description": "Collaborate with our master jewelers to bring your unique vision to life, from sketch to finished piece.",
+      "image": "https://uploads.nationaljeweler.com/uploads/efb7760668ccd19b7e71b8b904fb7f42.jpg"
+    },
+    {
+      "id": "S2",
+      "title": "Jewelry Repairs",
+      "duration": "1-5 Days",
+      "priceRange": "Varies",
+      "description": "Expert restoration and repair services, from simple chain mending to complex stone resetting.",
+      "image": "https://www.belljeweler.com/images/repair-full-width-mobile.jpg"
+    },
+    {
+      "id": "S3",
+      "title": "Expert Appraisals",
+      "duration": "45 Minutes",
+      "priceRange": "$150 - $400",
+      "description": "Certified appraisals for insurance, estate, or personal knowledge, conducted by our GIA-certified gemologists.",
+      "image": "https://cunninghamjewelers.com/cdn/shop/files/slideshow-mobile_2000x.jpg"
+    },
+    {
+      "id": "S4",
+      "title": "Wedding Collections",
+      "duration": "1-2 Hours",
+      "priceRange": "Varies",
+      "description": "A private viewing of our curated engagement rings and wedding bands. Find the symbol of your eternal bond.",
+      "image": "https://cdn.jewelryimages.net/static/domains/godwinjewelersv6/images/store-pics/header-3.png"
+    },
+    {
+      "id": "S5",
+      "title": "Private Consultations",
+      "duration": "1 Hour",
+      "priceRange": "Complimentary",
+      "description": "A dedicated one-on-one consultation to discuss custom projects, select gemstones, or explore our private collection.",
+      "image": "https://www.elitejewelers.com/cdn/shop/files/2.jpg"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "T1",
+      "name": "Isabella R.",
+      "review": "Jewelco Florence created the most breathtaking custom engagement ring for me. The craftsmanship is art. Thank you for making my dream a reality.",
+      "rating": 5
+    },
+    {
+      "id": "T2",
+      "name": "Marcus L.",
+      "review": "I brought in my grandfather's watch for repair, fearing it was beyond saving. Their team restored it beautifully. True masters of their craft.",
+      "rating": 5
+    },
+    {
+      "id": "T3",
+      "name": "Sophie & James",
+      "review": "The private consultation for our wedding bands was such a luxurious and personal experience. We found the perfect rings.",
+      "rating": 5
+    }
+  ],
+  "products": [
+    {
+      "id": "P1",
+      "slug": "the-florence-halo-ring",
+      "title": "The Florence Halo Ring",
+      "category": "Rings",
+      "price": 8500,
+      "salePrice": null,
+      "description": "A stunning 2.1-carat oval-cut center diamond, encircled by a delicate halo of micropavé diamonds. The platinum band is set for maximum brilliance.",
+      "images": [
+        "https://uploads.nationaljeweler.com/uploads/efb7760668ccd19b7e71b8b904fb7f42.jpg",
+        "https://happyjewelers.com/cdn/shop/files/Happy_Jewelers_-0005_1.jpg",
+        "https://i0.wp.com/bridalmusings.com/wp-content/uploads/2024/01/image-59.png"
+      ],
+      "materials": [
+        "Platinum 950",
+        "Diamond"
+      ],
+      "gemstones": [
+        "Diamond (2.1ct Center, 0.4ct Pavé)"
+      ],
+      "weight": "5.2g",
+      "dimensions": "Band width 1.8mm",
+      "sku": "JF-R-001",
+      "stock": 10,
+      "rating": 5,
+      "tags": [
+        "engagement",
+        "halo",
+        "platinum",
+        "diamond"
+      ]
+    },
+    {
+      "id": "P2",
+      "slug": "gilded-lily-pendant",
+      "title": "Gilded Lily Pendant",
+      "category": "Necklaces",
+      "price": 2200,
+      "salePrice": 1950,
+      "description": "An elegant 18k yellow gold pendant inspired by the Florentine lily. A single bezel-set diamond rests at its heart. Paired with a delicate 18-inch chain.",
+      "images": [
+        "https://www.thekingsjewelers.com/images/popupImg-mob.png",
+        "https://images.squarespace-cdn.com/content/v1/5f02f2c47ffe4f31a89b377a/4f38240c-2b2f-427c-9525-057ca378cfe8/Blue_American+jewelers.jpg",
+        "https://www.cooperfinejewelers.com/cdn/shop/files/bridal-Jewelry-in-texarkana-tx.webp"
+      ],
+      "materials": [
+        "18k Yellow Gold",
+        "Diamond"
+      ],
+      "gemstones": [
+        "Diamond (0.15ct)"
+      ],
+      "weight": "4.5g",
+      "dimensions": "Chain 18in, Pendant 15mm",
+      "sku": "JF-N-002",
+      "stock": 15,
+      "rating": 4.5,
+      "tags": [
+        "gold",
+        "pendant",
+        "floral",
+        "everyday"
+      ]
+    },
+    {
+      "id": "P3",
+      "slug": "eterno-chronograph-watch",
+      "title": "Eterno Chronograph",
+      "category": "Watches",
+      "price": 7800,
+      "salePrice": null,
+      "description": "A timeless 42mm chronograph in stainless steel with a striking midnight blue dial. Features an automatic Swiss movement and a sapphire crystal caseback.",
+      "images": [
+        "https://noahsfinejewelry.com/cdn/shop/files/Rolex_Watches_Noah_s_Fine_Watches_Jewelry.jpg",
+        "https://revolutionwatch.com/wp-content/uploads/2025/01/28-Tiffany-LVMH-2025.jpg",
+        "https://img.drz.lazcdn.com/static/lk/p/5b92b24b6104badf4d6cd98f574927af.jpg_960x960q80.jpg_.webp"
+      ],
+      "materials": [
+        "Stainless Steel",
+        "Sapphire Crystal",
+        "Leather"
+      ],
+      "gemstones": [],
+      "weight": "120g",
+      "dimensions": "Case 42mm",
+      "sku": "JF-W-001",
+      "stock": 5,
+      "rating": 5,
+      "tags": [
+        "watch",
+        "chronograph",
+        "automatic",
+        "swiss"
+      ]
+    },
+    {
+      "id": "P4",
+      "slug": "sapphire-riviera-earrings",
+      "title": "Sapphire Riviera Earrings",
+      "category": "Earrings",
+      "price": 5300,
+      "salePrice": null,
+      "description": "Deep blue oval sapphires drop gracefully from a line of brilliant-cut diamonds, set in 18k white gold. Perfect for an elegant evening.",
+      "images": [
+        "https://n.nordstrommedia.com/it/ab89b748-7488-488f-b3d5-84074d6722c5.jpeg",
+        "https://www.chamathkajewellers.lk/wp-content/uploads/2024/08/NATURES-ESSENCE-BLUE-SAPPHIRE-RING-scaled.jpg",
+        "https://img.drz.lazcdn.com/static/lk/p/efbc7bbe7e9b6f4f927d2bfa2d079c89.jpg_720x720q80.jpg"
+      ],
+      "materials": [
+        "18k White Gold",
+        "Sapphire",
+        "Diamond"
+      ],
+      "gemstones": [
+        "Sapphire (4.0ct total)",
+        "Diamond (0.8ct total)"
+      ],
+      "weight": "6.1g",
+      "dimensions": "Length 25mm",
+      "sku": "JF-E-001",
+      "stock": 8,
+      "rating": 4.8,
+      "tags": [
+        "earrings",
+        "sapphire",
+        "diamond",
+        "drop"
+      ]
+    },
+    {
+      "id": "P5",
+      "slug": "medici-link-bracelet",
+      "title": "Medici Link Bracelet",
+      "category": "Bracelets",
+      "price": 3100,
+      "salePrice": null,
+      "description": "A bold yet classic 18k yellow gold link bracelet, handcrafted with a high-polish finish. A statement of timeless Italian style.",
+      "images": [
+        "https://i0.wp.com/www.rajajewellers.com/wp-content/uploads/2024/02/all_0008_Layer-1-scaled-1.jpg",
+        "https://www.swarnamahal.lk/cdn/shop/collections/BR0000129-big.jpg?",
+        "https://img.drz.lazcdn.com/static/lk/p/6a9475c2753f08ba0786eb3c8010eeed.jpg_720x720q80.jpg"
+      ],
+      "materials": [
+        "18k Yellow Gold"
+      ],
+      "gemstones": [],
+      "weight": "22.5g",
+      "dimensions": "Length 7.5in, Width 8mm",
+      "sku": "JF-B-001",
+      "stock": 12,
+      "rating": 4.7,
+      "tags": [
+        "bracelet",
+        "gold",
+        "chain",
+        "classic"
+      ]
+    },
+    {
+      "id": "P6",
+      "slug": "cushion-cut-morganite-gem",
+      "title": "Loose Cushion-Cut Morganite",
+      "category": "Loose Gemstones",
+      "price": 1800,
+      "salePrice": null,
+      "description": "A vibrant 4.5-carat loose morganite with a beautiful peachy-pink hue and excellent clarity. Perfect for a custom design project.",
+      "images": [
+        "https://www.mygemologist.com/wp-content/uploads/2013/07/loose-sapphire-gems-and-sapphire-jewelry-in-many-colors.jpg",
+        "https://m.media-amazon.com/images/I/91VI6XBuzzL._AC_UY1000_.jpg",
+        "https://chalmersjewelers.com/cdn/shop/collections/LOOSEGEMSCol.png"
+      ],
+      "materials": [
+        "Morganite"
+      ],
+      "gemstones": [
+        "Morganite (4.5ct)"
+      ],
+      "weight": "0.9g",
+      "dimensions": "10mm x 8mm",
+      "sku": "JF-G-001",
+      "stock": 20,
+      "rating": 4.9,
+      "tags": [
+        "gemstone",
+        "loose",
+        "morganite",
+        "custom"
+      ]
+    },
+    {
+      "id": "P7",
+      "slug": "art-deco-emerald-ring",
+      "title": "Art Deco Emerald Ring",
+      "category": "Rings",
+      "price": 12500,
+      "salePrice": null,
+      "description": "A striking vintage-inspired design featuring a 3.0-carat Colombian emerald, flanked by geometric baguette diamonds in a platinum setting.",
+      "images": [
+        "https://www.brides.com/thmb/OPUCkkdHcXJGhbyekrZPRoFsUmE=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/sq-596f021e90a74f7d844713dbd362593e.jpg",
+        "https://img.drz.lazcdn.com/static/lk/p/c424bcc1b4c3df965c800204e1e445d5.jpg_720x720q80.jpg",
+        "https://jewelrydesigns.com/wp-content/uploads/pc-Rings-mobile.jpg"
+      ],
+      "materials": [
+        "Platinum 950",
+        "Emerald",
+        "Diamond"
+      ],
+      "gemstones": [
+        "Emerald (3.0ct)",
+        "Diamond (1.2ct total)"
+      ],
+      "weight": "7.1g",
+      "dimensions": "Band width 2.0mm",
+      "sku": "JF-R-003",
+      "stock": 3,
+      "rating": 5,
+      "tags": [
+        "ring",
+        "emerald",
+        "art-deco",
+        "vintage"
+      ]
+    },
+    {
+      "id": "P8",
+      "slug": "diamond-tennis-bracelet",
+      "title": "Classic Diamond Tennis Bracelet",
+      "category": "Bracelets",
+      "price": 9800,
+      "salePrice": null,
+      "description": "An essential piece. 5.0-carat total weight of brilliant round diamonds, set in a flexible 18k white gold line bracelet. A timeless gift.",
+      "images": [
+        "https://i0.wp.com/www.rajajewellers.com/wp-content/uploads/2024/02/all_0008_Layer-1-scaled-1.jpg",
+        "https://www.swarnamahal.lk/cdn/shop/collections/BR0000129-big.jpg?",
+        "https://img.drz.lazcdn.com/static/lk/p/6a9475c2753f08ba0786eb3c8010eeed.jpg_720x720q80.jpg"
+      ],
+      "materials": [
+        "18k White Gold",
+        "Diamond"
+      ],
+      "gemstones": [
+        "Diamond (5.0ct total)"
+      ],
+      "weight": "14.0g",
+      "dimensions": "Length 7in, Width 3mm",
+      "sku": "JF-B-002",
+      "stock": 7,
+      "rating": 5,
+      "tags": [
+        "bracelet",
+        "diamond",
+        "tennis",
+        "classic"
+      ]
+    },
+    {
+      "id": "P9",
+      "slug": "rose-gold-eterna-watch",
+      "title": "Eterna Moonphase Watch",
+      "category": "Watches",
+      "price": 14200,
+      "salePrice": null,
+      "description": "A romantic 38mm ladies' watch in 18k rose gold with a white mother-of-pearl dial and a beautiful moonphase complication. Brown alligator strap.",
+      "images": [
+        "https://noahsfinejewelry.com/cdn/shop/files/Rolex_Watches_Noah_s_Fine_Watches_Jewelry.jpg",
+        "https://revolutionwatch.com/wp-content/uploads/2025/01/28-Tiffany-LVMH-2025.jpg",
+        "https://img.drz.lazcdn.com/static/lk/p/5b92b24b6104badf4d6cd98f574927af.jpg_960x960q80.jpg_.webp"
+      ],
+      "materials": [
+        "18k Rose Gold",
+        "Mother of Pearl",
+        "Alligator Leather"
+      ],
+      "gemstones": [
+        "Diamond (0.05ct accents)"
+      ],
+      "weight": "85g",
+      "dimensions": "Case 38mm",
+      "sku": "JF-W-002",
+      "stock": 4,
+      "rating": 4.9,
+      "tags": [
+        "watch",
+        "rose-gold",
+        "moonphase",
+        "ladies"
+      ]
+    },
+    {
+      "id": "P10",
+      "slug": "pearl-drop-earrings",
+      "title": "Akoya Pearl Drop Earrings",
+      "category": "Earrings",
+      "price": 1350,
+      "salePrice": null,
+      "description": "Lustrous 9mm Akoya pearls suspended from simple 18k yellow gold hooks. A timeless and elegant staple for any jewelry collection.",
+      "images": [
+        "https://n.nordstrommedia.com/it/ab89b748-7488-488f-b3d5-84074d6722c5.jpeg",
+        "https://www.chamathkajewellers.lk/wp-content/uploads/2024/08/NATURES-ESSENCE-BLUE-SAPPHIRE-RING-scaled.jpg",
+        "https://img.drz.lazcdn.com/static/lk/p/efbc7bbe7e9b6f4f927d2bfa2d079c89.jpg_720x720q80.jpg"
+      ],
+      "materials": [
+        "18k Yellow Gold",
+        "Akoya Pearl"
+      ],
+      "gemstones": [
+        "Akoya Pearl (9mm)"
+      ],
+      "weight": "3.8g",
+      "dimensions": "Length 20mm",
+      "sku": "JF-E-002",
+      "stock": 0,
+      "rating": 4.8,
+      "tags": [
+        "earrings",
+        "pearl",
+        "akoya",
+        "classic"
+      ]
+    },
+    {
+      "id": "P11",
+      "slug": "lira-coin-necklace",
+      "title": "Lira Coin Necklace",
+      "category": "Necklaces",
+      "price": 2400,
+      "salePrice": null,
+      "description": "A genuine vintage Italian Lira coin bezel-set in a heavy 18k yellow gold frame, hanging from a sturdy rolo chain. A nod to classic Italian heritage.",
+      "images": [
+        "https://www.thekingsjewelers.com/images/popupImg-mob.png",
+        "https://images.squarespace-cdn.com/content/v1/5f02f2c47ffe4f31a89b377a/4f38240c-2b2f-427c-9525-057ca378cfe8/Blue_American+jewelers.jpg",
+        "https://www.cooperfinejewelers.com/cdn/shop/files/bridal-Jewelry-in-texarkana-tx.webp"
+      ],
+      "materials": [
+        "18k Yellow Gold",
+        "Vintage Coin"
+      ],
+      "gemstones": [],
+      "weight": "15.5g",
+      "dimensions": "Chain 20in, Pendant 22mm",
+      "sku": "JF-N-003",
+      "stock": 9,
+      "rating": 4.6,
+      "tags": [
+        "necklace",
+        "gold",
+        "coin",
+        "vintage"
+      ]
+    },
+    {
+      "id": "P12",
+      "slug": "oval-padparadscha-sapphire",
+      "title": "Loose Padparadscha Sapphire",
+      "category": "Loose Gemstones",
+      "price": 22000,
+      "salePrice": null,
+      "description": "An exceptionally rare 2.8-carat oval-cut Padparadscha sapphire, exhibiting a perfect balance of pink and orange. GIA certified, unheated.",
+      "images": [
+        "https://www.mygemologist.com/wp-content/uploads/2013/07/loose-sapphire-gems-and-sapphire-jewelry-in-many-colors.jpg",
+        "https://m.media-amazon.com/images/I/91VI6XBuzzL._AC_UY1000_.jpg",
+        "https://chalmersjewelers.com/cdn/shop/collections/LOOSEGEMSCol.png"
+      
+      ],
+      "materials": [
+        "Padparadscha Sapphire"
+      ],
+      "gemstones": [
+        "Padparadscha Sapphire (2.8ct)"
+      ],
+      "weight": "0.56g",
+      "dimensions": "9.1mm x 7.2mm",
+      "sku": "JF-G-002",
+      "stock": 1,
+      "rating": 5,
+      "tags": [
+        "gemstone",
+        "loose",
+        "sapphire",
+        "rare",
+        "unheated"
+      ]
+    }
+  ]
+}

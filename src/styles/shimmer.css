@@ -1,0 +1,57 @@
+/*
+  This file defines the gold shimmer animations and utilities
+  requested in the prompt.
+*/
+
+/* Define the shimmer animation used below */
+@keyframes goldShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@layer utilities {
+    /*
+      Utility for applying shimmer to text.
+      The text color becomes a transparent mask for the gradient.
+    */
+    .gold-shimmer-text {
+      background-image: var(--gold-gradient);
+      background-size: 200% 100%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-fill-color: transparent;
+      animation: goldShimmer 3s linear infinite;
+    }
+  
+    /*
+      Utility for applying shimmer to a button's background ON HOVER.
+      We use a pseudo-element for a smooth effect.
+    */
+    .gold-shimmer-bg-hover {
+      position: relative;
+      overflow: hidden;
+      /* Base background */
+      background-color: var(--accent);
+      z-index: 1;
+    }
+  
+    .gold-shimmer-bg-hover::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: var(--gold-gradient);
+      background-size: 200% 100%;
+      opacity: 0;
+      transition: opacity 0.3s ease-in-out;
+      z-index: -1;
+    }
+  
+    .gold-shimmer-bg-hover:hover::before {
+      opacity: 1;
+      animation: goldShimmer 1.5s ease-in-out;
+    }
+  }

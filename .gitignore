@@ -1,0 +1,47 @@
+# Node.js dependencies
+/node_modules
+
+# Next.js build output and cache
+/.next/
+/out/
+/.swc/
+
+# General build/dist folders
+/build
+/dist
+
+# Environment variables
+# DO NOT commit these files. They contain sensitive keys.
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env.*.local
+
+# Log files
+npm-debug.log*
+yarn-error.log
+yarn-debug.log
+pnpm-debug.log
+*.log
+logs/
+
+# IDE & editor folders
+.vscode/
+.idea/
+
+# OS-generated files
+# macOS
+.DS_Store
+._*
+# Windows
+Thumbs.db
+desktop.ini
+
+# Test reports
+/coverage
+.cache

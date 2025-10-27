@@ -1,0 +1,102 @@
+/* Import Tailwind base styles */
+@tailwind base;
+@tailwind components;
+
+/*
+  Custom component styles (from shimmer.css)
+*/
+@layer components {
+  /*
+    Utility for applying shimmer to text.
+    The text color becomes a transparent mask for the gradient.
+  */
+  .gold-shimmer-text {
+    background-image: var(--gold-gradient);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+    animation: goldShimmer 3s linear infinite;
+  }
+
+  /*
+    Utility for applying shimmer to a button's background ON HOVER.
+    We use a pseudo-element for a smooth effect.
+  */
+  .gold-shimmer-bg-hover {
+    position: relative;
+    overflow: hidden;
+    /* Base background */
+    background-color: var(--accent);
+    z-index: 1;
+  }
+
+  .gold-shimmer-bg-hover::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: var(--gold-gradient);
+    background-size: 200% 100%;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    z-index: -1;
+  }
+
+  .gold-shimmer-bg-hover:hover::before {
+    opacity: 1;
+    animation: goldShimmer 1.5s ease-in-out;
+  }
+}
+
+@tailwind utilities;
+
+/* Define light and dark theme variables */
+@layer base {
+  :root {
+    /* Light Mode */
+    --bg-light: #ffffff;
+    --text-light: #1f2937; /* gray-800 */
+    --gold-100: #d4af37;
+    --gold-200: #ffd97a;
+    --accent: #c09a2b; /* Darker gold for buttons/links */
+
+    /* Gold gradient for shimmer */
+    --gold-gradient: linear-gradient(100deg, #d4af37, #ffd97a, #d4af37);
+  }
+
+  .dark {
+    /* Dark Mode */
+    --bg-light: #0b0b0d; /* Our dark background */
+    --text-light: #f3f4f6; /* gray-100 */
+    --gold-100: #d4af37;
+    --gold-200: #ffd97a;
+    --accent: #e6c567; /* Brighter gold for dark mode */
+  }
+
+  /* Base typography settings */
+  body {
+    @apply bg-light-bg text-light-text;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-light-text;
+  }
+
+  /* Style for links */
+  a {
+    @apply text-accent hover:text-gold-100 transition-colors;
+  }
+  
+  /* Form styling overrides */
+  .form-input,
+  .form-textarea,
+  .form-select {
+    @apply bg-white dark:bg-gray-900 border-gray-300 dark:border-gray-700 rounded-lg shadow-sm focus:border-accent focus:ring-accent;
+  }
+}
